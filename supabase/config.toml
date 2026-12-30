@@ -1,0 +1,3 @@
+[functions.morakem-signup]
+# Registration occurs before a session exists. The function verifies the project key and rate limit.
+verify_jwt = false
