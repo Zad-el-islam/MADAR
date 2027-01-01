@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "مُراكِم | MORAKEM V5.5.1",
+  "name": "مُراكِم | MORAKEM V5.6",
   "short_name": "مُراكِم",
-  "description": "صحوة مُراكِم · صحبة تعينك، وتركيز يبني مستقبلك",
+  "description": "رحلة البناء · ارتقِ بنفسك، وبارك في وقتك",
   "lang": "ar",
   "dir": "rtl",
   "scope": "./",
@@ -12,19 +12,19 @@
   "background_color": "#081417",
   "icons": [
     {
-      "src": "./icon-192.webp?v=551",
+      "src": "./icon-192.webp?v=56a",
       "sizes": "192x192",
       "type": "image/webp",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.webp?v=551",
+      "src": "./icon-512.webp?v=56a",
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"
     },
     {
-      "src": "./maskable-512.png?v=551",
+      "src": "./maskable-512.png?v=56a",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

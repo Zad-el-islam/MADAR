@@ -939,7 +939,7 @@ These images are part of the app’s interface. The Pexels License governs reuse
 
 
 ../assets/DHIKR.md
-# مُراكِم | مراجعة نصوص «زاد الذكر»
+# أرشيف النسخة الأصلية | مراجعة نصوص «زاد الذكر»
 
 تضم المجموعة الأصلية ٣٢ بطاقة، وأصبح مجموع البطاقات المدمجة ٤٦ بعد توسيعها في V5.4. لكل بطاقة نص ومرجع ورابط للمراجعة. بعض الصيغ تجتمع في أكثر من قسم باختلاف السياق أو العدد.
 
@@ -1054,3 +1054,13 @@ Egypt directory — selected place names and coordinates from GeoNames.
 https://download.geonames.org/export/dump/EG.zip
 https://www.geonames.org/export/ | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Selected, grouped by governorate, and labeled in Arabic and English.
+
+MORAKEM V5.6 — رحلة البناء
+حلّ الرسم العثماني محلّ الرسم الإملائي في مقاطع الدعاء الخمسة. الآيات ومقاطع الأدعية من نصّ حفص العثماني في Quran.com. تفصل علامة ۝ بين الآيات المعروضة معًا. تظهر روابط السور والآيات في البطاقة أو تحت «عرض الدليل». الشرح الموجز في طمأنينة صياغة للمعنى بالاستفادة من التفسير الميسّر. الاقتراحات اليومية من إعداد الموقع.
+https://quran.com/
+https://quran.com/94:5/tafsirs/16
+https://dorar.net/azkar/adhkar/343
+التهليل بأعداد مختلفة في بطاقة واحدة لكل فترة. يختار القارئ عددًا من الدليل. تُجمع سور الإخلاص والفلق والناس في قراءة واحدة تتكرّر ثلاثًا. تُفصل أعداد التلاوة عن تكرار تنبيهات المستخدم.
+حديث البكور في جامع الترمذي 1212، حسّنه الترمذي. https://dorar.net/h/cMhJRxqK/osoul
+القيلولة اقتراح للراحة. لم يُعرض حديثها كحديث متفق على ثبوته. انظر https://dorar.net/h/PgvzgRyQ و https://dorar.net/h/nRHxuwiU
+نصوص الأدلة وروابطها ضمن كل بطاقة. أذكار المستخدم منفصلة عن هذه المجموعة.
