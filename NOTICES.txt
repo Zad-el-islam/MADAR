@@ -941,7 +941,7 @@ These images are part of the app’s interface. The Pexels License governs reuse
 ../assets/DHIKR.md
 # مُراكِم | مراجعة نصوص «زاد الذكر»
 
-تضم المكتبة ٣٢ بطاقة. لكل بطاقة نص ومرجع ورابط للمراجعة. بعض الصيغ تجتمع في أكثر من قسم باختلاف السياق أو العدد.
+تضم المجموعة الأصلية ٣٢ بطاقة، وأصبح مجموع البطاقات المدمجة ٤٦ بعد توسيعها في V5.4. لكل بطاقة نص ومرجع ورابط للمراجعة. بعض الصيغ تجتمع في أكثر من قسم باختلاف السياق أو العدد.
 
 | القسم | عدد البطاقات |
 | --- | ---: |
@@ -1014,15 +1014,43 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 Tesseract tessdata_fast: Arabic and English, Apache 2.0. https://github.com/tesseract-ocr/tessdata_fast
-MORAKEM V5.4 | Calls to prayer. Original field recordings (not generated).
+MORAKEM V5.5 | Calls to prayer. Original field recordings (not generated).
 Transferred to mono MPEG audio and level adjusted. These are recording credits,
 not claims that the recorder was the caller. No affiliation or endorsement.
-Mecca — Seyfula Islam, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
-https://commons.wikimedia.org/wiki/File:Adhan,_Great_Mosque_of_Mecca_-_Jan_21,_2013.webm
+The paths mecca.mp3 and cairo.mp3 are retained for compatibility with prior
+settings. They do not indicate the geographic origins of the new recordings.
+mecca.mp3 — Adhan in Shalqar mosque, Esetok, Kazakhstan, December 27, 2014.
+https://commons.wikimedia.org/wiki/File:Adhan_in_Shalqar_mosque.webm
+Adapted: extracted the call, trimmed surrounding noise and the later invocation,
+attenuated handling noise, filtered and adjusted levels. MPEG mono, 32 kHz.
+cairo.mp3 — Azan.ogg, Andrewler, September 3, 2022. Location not specified.
+https://commons.wikimedia.org/wiki/File:Azan.ogg
+Adapted: trimmed the invocation after the call and adjusted gain. MPEG mono, 32 kHz.
+Both original works and both audio adaptations (mecca.mp3 and cairo.mp3) are
+licensed under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Share alike when distributing adaptations of those recordings.
 Medina — ejaz215, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg
 Another voice — Adam-synagda, CC0 https://creativecommons.org/publicdomain/zero/1.0/
 https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg
-Cairo — 3bagbrew, CC0 https://creativecommons.org/publicdomain/zero/1.0/
-https://freesound.org/people/3bagbrew/sounds/511003/
-sand, paper, dew, tap and wind are original, non-musical sound effects for this release.
+None of these four recordings is labeled as Fajr-specific.
+The tap and wind reminder effects from V5.4 are unchanged.
+
+MORAKEM V5.5 | Natural effects. Local edited excerpts, not YouTube audio.
+sand.mp3 — Hourglass Sand.wav by Benboncan (contact microphone).
+https://freesound.org/people/Benboncan/sounds/122863/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+paper.mp3 — Page Turn (2) by OwlStorm (Ashe Kirk).
+https://freesound.org/people/OwlStorm/sounds/151221/
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+dew.mp3 — Water Drop Single by EminYILDIRIM (Zoom H6), first drop only.
+https://freesound.org/people/EminYILDIRIM/sounds/536113/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+All three: cropped, gently filtered, faded, leveled and converted to mono MP3,
+32 kHz, 112 kbps. Sand also crossfaded for looping. No music or speech added.
+Credits identify independent contributors. No endorsement is implied.
+
+Egypt directory — selected place names and coordinates from GeoNames.
+https://download.geonames.org/export/dump/EG.zip
+https://www.geonames.org/export/ | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Selected, grouped by governorate, and labeled in Arabic and English.
