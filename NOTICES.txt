@@ -1014,3 +1014,15 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 Tesseract tessdata_fast: Arabic and English, Apache 2.0. https://github.com/tesseract-ocr/tessdata_fast
+MORAKEM V5.4 | Calls to prayer. Original field recordings (not generated).
+Transferred to mono MPEG audio and level adjusted. These are recording credits,
+not claims that the recorder was the caller. No affiliation or endorsement.
+Mecca — Seyfula Islam, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Adhan,_Great_Mosque_of_Mecca_-_Jan_21,_2013.webm
+Medina — ejaz215, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg
+Another voice — Adam-synagda, CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg
+Cairo — 3bagbrew, CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/3bagbrew/sounds/511003/
+sand, paper, dew, tap and wind are original, non-musical sound effects for this release.
