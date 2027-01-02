@@ -1055,7 +1055,7 @@ https://download.geonames.org/export/dump/EG.zip
 https://www.geonames.org/export/ | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Selected, grouped by governorate, and labeled in Arabic and English.
 
-MORAKEM V5.6 — رحلة البناء
+MORAKEM V5.6.1 — رحلة البناء
 حلّ الرسم العثماني محلّ الرسم الإملائي في مقاطع الدعاء الخمسة. الآيات ومقاطع الأدعية من نصّ حفص العثماني في Quran.com. تفصل علامة ۝ بين الآيات المعروضة معًا. تظهر روابط السور والآيات في البطاقة أو تحت «عرض الدليل». الشرح الموجز في طمأنينة صياغة للمعنى بالاستفادة من التفسير الميسّر. الاقتراحات اليومية من إعداد الموقع.
 https://quran.com/
 https://quran.com/94:5/tafsirs/16
